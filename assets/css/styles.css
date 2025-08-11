@@ -1,0 +1,76 @@
+/* Paleta baseada na imagem de referência
+   Azul-primário: #0d6efd (Bootstrap primary)
+   Verde-acento (sorriso): #2dd4bf
+   Fundo suave: #f8fafc
+*/
+:root {
+  --accent: #2dd4bf; /* teal/verde-água */
+  --soft-primary: #e7f1ff;
+  --soft-accent: #e6fffb;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif; color: #1f2937; }
+
+/*************************
+  Navbar
+*************************/
+.navbar .nav-link { font-weight: 500; }
+.navbar .btn { font-weight: 600; }
+.brand-circle {
+  display: inline-grid; place-items: center;
+  width: 40px; height: 40px; border-radius: 12px;
+  background: var(--bs-primary);
+  color: #fff; font-weight: 700;
+}
+.brand-circle-sm { width: 32px; height: 32px; border-radius: 10px; font-size: .9rem; }
+
+/*************************
+  Hero
+*************************/
+.section-padding-top { padding-top: calc(88px + 2rem); }
+.section-padding { padding: 4rem 0; }
+.hero .text-accent { color: var(--accent); }
+
+.badge-icon {
+  display: inline-grid; place-items: center; width: 40px; height: 40px;
+  border-radius: 10px; background: #f3f4f6;
+}
+.bg-soft-primary { background: var(--soft-primary) !important; }
+.bg-soft-accent { background: var(--soft-accent) !important; }
+.text-accent { color: var(--accent) !important; }
+
+.hero-card img { aspect-ratio: 4/3; object-fit: cover; }
+.stat { padding: .75rem 1rem; background: #fff; border: 1px solid #eef2f7; border-radius: 12px; }
+
+.service-card { border: 1px solid #eef2f7; border-radius: 16px; }
+.service-card .service-icon {
+  width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; margin-bottom: .75rem;
+}
+
+.testimonial { background: #ffffff; border: 1px solid #eef2f7; }
+
+/* Contato */
+.contact-card { border: 1px solid #eef2f7; }
+
+/* Footer */
+.footer { background: #0b1324; color: #cbd5e1; }
+.footer a { color: #e2e8f0; }
+.footer .brand-circle { background: var(--accent); color: #0b1324; }
+
+/* WhatsApp FAB */
+.whatsapp-fab {
+  position: fixed; right: 18px; bottom: 18px; z-index: 1050;
+  width: 56px; height: 56px; display: grid; place-items: center;
+  background: #25D366; color: white; border-radius: 16px; text-decoration: none;
+  box-shadow: 0 10px 20px rgba(0,0,0,.15);
+}
+.whatsapp-fab:hover { transform: translateY(-2px); color: #fff; }
+
+/* Utilities */
+.rounded-4 { border-radius: 1rem !important; }
+.shadow-sm { box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06) !important; }
+
+/* Small tweaks */
+.carousel .testimonial { min-height: 180px; }
